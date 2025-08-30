@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card"> 
+        <div class="search">
+            <input type="text" id="city-input" placeholder="Введите город" spellcheck="false">
+            <button id="search-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="11" cy="11" r="8" stroke="#555" stroke-width="2"/>
+                    <path d="M21 21L16.65 16.65" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+        <div class="error" id="error-message">
+            <p>Нет такого города</p>
+        </div>
+        <div class="loading" id="loading"></div>
+        <div class="weather" id="weather">
+            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iNDUiIGZpbGw9IiM4Q0FFREYiLz4KICA8cGF0aCBkPSJNNjUgMjVINDMuOTYzYy01LjUyIDAtMTAgNC40OC0xMCAxMHM0LjQ4IDEwIDEwIDEwSDY1YzUuNTIgMCAxMC00LjQ4IDEwLTEwcy00LjQ4LTEwLTEwLTEweiIgZmlsbD0iI0ZGRiIvPgo8L3N2Zz4=" class="weather-icon" id="weather-icon">
+            <h1 class="temp" id="temperature">22°C</h1>
+            <h2 class="city" id="city-name">New York</h2>
+            <div class="details">
+                <div class="col">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 3v18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M15 10.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5S9.672 9 10.5 9h3c.828 0 1.5.672 1.5 1.5z" stroke="white" stroke-width="2"/>
+                        <path d="M12 3a5 5 0 0 1 5 5c0 2.76-2.5 5-5 5s-5-2.24-5-5a5 5 0 0 1 5-5z" stroke="white" stroke-width="2" fill="none"/>
+                    </svg>
+                    <div>
+                        <p class="humidity" id="humidity">50%</p>
+                        <p>Влажность</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 18v2H3v-2h18zM6 12h12v2H6v-2zm-3-4h18v2H3V8zm12-4h6v2h-6V4z" stroke="white" stroke-width="2" fill="white"/>
+                    </svg>
+                    <div>
+                        <p class="wind" id="wind-speed">15 км/ч</p>
+                        <p>Скорость ветра</p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
