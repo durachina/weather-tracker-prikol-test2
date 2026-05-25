@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card"> 
+        <div class="search">
+            <input type="text" id="city-input" placeholder="Введите город" spellcheck="false">
+            <button id="search-btn"><img src="images/search.png"></button>
+        </div>
+        <div class="error" id="error-message">
+            <p>нет такого города</p>
+        </div>
+        <div class="weather" id="weather">
+            <img src="images/rain.png" class="weather-icon" id="weather-icon">
+            <h1 class="temp" id="temperature">22°C</h1>
+            <h2 class="city" id="city-name">New York</h2>
+            <div class="details">
+                <div class="col">
+                    <img src="images/humidity.png">
+                    <div>
+                        <p class="humidity" id="humidity">50%</p>
+                        <p>Влажность</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="images/wind.png">
+                    <div>
+                        <p class="wind" id="wind-speed">15 км/ч</p>
+                        <p>Скорость ветра</p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
